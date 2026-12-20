@@ -4,6 +4,27 @@ Atom Lensflareは、Adobe After Effectsでレンズフレアを作るWindows専�
 
 **動作確認環境：After Effects CC 26 / 27（Windows）**
 
+## スクリーンショット
+
+![白い光条と虹色のゴースト](atom-prism.webp)
+
+<p>
+  <img src="atom-gold.webp" width="32%" alt="金色の光源と青いゴースト">
+  <img src="atom-spectral.webp" width="32%" alt="青い光源と虹色のスペクトルリング">
+  <img src="atom-hex.webp" width="32%" alt="六角形が連なる光">
+</p>
+
+<details>
+<summary>ほかの作例を見る</summary>
+
+<p>
+  <img src="atom-soft.webp" width="32%" alt="青紫ににじむ柔らかな反射">
+  <img src="atom-arc.webp" width="32%" alt="青い光条と弧を描く反射">
+  <img src="atom-arc-variant.webp" width="32%" alt="青い弧を描くフレアの別カット">
+</p>
+
+</details>
+
 ## 主な機能
 
 - **フレアを組み立てる**：パーツを追加・削除し、色、大きさ、位置、明るさなどを調整。複数のパーツをグループにまとめられます。
@@ -13,7 +34,7 @@ Atom Lensflareは、Adobe After Effectsでレンズフレアを作るWindows専�
 
 ## ダウンロード
 
-現在は配布準備中です。配布開始後は、このリポジトリの右側にある **Releases**、または [Releases ページ](../../releases) を開いてください。試したいリリースの **Assets** から **Windows 64-bit向けの配布用ZIP** をダウンロードします。GitHubが自動で表示する「Source code (zip)」はインストール用ではありません。
+現在はβテスト中です。このリポジトリの右側にある **Releases**、または [β版のリリースページ](https://github.com/Wallsoftware1/Atom-Lensflare/releases/tag/v0.19.7-beta) を開いてください。試したいリリースの **Assets** から **Windows 64-bit向けの配布用ZIP** をダウンロードします。GitHubが自動で表示する「Source code (zip)」はインストール用ではありません。
 
 動作確認済みのAfter Effectsのバージョンと既知の問題は、各リリースの説明をご確認ください。
 
@@ -38,6 +59,8 @@ Atom Lensflareは、Adobe After Effectsでレンズフレアを作るWindows専�
 全体の光量は［明るさ］、パーツの大きさは［サイズ］、ゴースト同士の間隔は［広がり］で調整します。光源をアニメーションさせるときは、AE の［光源］にキーフレームを打ってください。
 
 ### 独自ウィンドウでの調整
+
+![Atom Lensflareの専用エディター](atom-editor.webp)
 
 ［フレアを編集…］を押すと、独自ウィンドウの編集画面が開きます。映像に重ねると、黒い背景で見ていたときよりも淡い光が見えにくくなることがあります。色や明るさを詰めるときは、AE 側のエフェクトコントロールで［プレビュー背景］に実際の映像を指定しておくと、背景レイヤーがプレビューに出るのでおすすめです。
 
@@ -115,6 +138,8 @@ Atom Lensflareは、Adobe After Effectsでレンズフレアを作るWindows専�
 
 ### AE のエフェクトコントロールで仕上げる
 
+![After Effectsのエフェクトコントロール](atom-ae-controls.webp)
+
 - **遮蔽**：AE 側で遮蔽レイヤーを指定し、光源が建物などの後ろに入るときに光を弱めます。
 - **レンズテクスチャ**：レンズ汚れテクスチャ素材などを指定するとリアルになります。
 
@@ -129,6 +154,12 @@ Atom Lensflareは、Adobe After Effectsでレンズフレアを作るWindows専�
 
 ## β版について
 
-β版を既存のプロジェクトで試すときは、元のAEPを残して別名で保存してください。β版で保存した設定やプリセットは、正式版に引き継げない場合があります。
+β版を既存のプロジェクトで試すときは、元のAEPを残して別名で保存してください。β版で保存したフレア設定やプリセットは、正式版に引き継げません。
+
+## 使用許諾
+
+Atom Lensflare は、個人制作・商用制作のどちらにも使えます。このプラグインで作った映像や画像は、公開・販売できます。
+
+プラグイン本体（`.aex`）や配布用ZIPの販売・再配布はご遠慮ください。紹介するときは、ファイルを転載せず、このGitHubページへのリンクを共有してください。
 
 不具合のご報告は、[ご意見・ご要望掲示板](https://bbs.wallsoftware.chatgpt.site)へお願いします。
