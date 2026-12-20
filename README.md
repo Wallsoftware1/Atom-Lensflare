@@ -4,6 +4,8 @@ Atom Lensflareは、Adobe After Effectsでレンズフレアを作るWindows専�
 
 **動作確認環境：After Effects CC 26 / 27（Windows）**
 
+X：[Wall software（@WALLSoftware）](https://x.com/WALLSoftware)
+
 ## スクリーンショット
 
 ![白い光条と虹色のゴースト](atom-prism.webp)
