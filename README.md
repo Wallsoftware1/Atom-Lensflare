@@ -1,6 +1,6 @@
 # Atom Lensflare
 
-Atom Lensflareは、Adobe After Effectsでレンズフレアを作るWindows専用プラグインです。中心光、ゴースト、光条、リングなどを専用エディターで重ねて、控えめな逆光から強い演出光まで組み立てられます。
+Atom Lensflareは、Adobe After Effectsでレンズフレアを作るWindows専用プラグインです。専用エディターで、中心光・ゴースト・光条・リングなどのパーツを自由に追加・削除し、色や形、サイズを一つずつ調整できます。 パーツを重ねて、控えめな逆光から強い演出光まで作れます。
 
 **動作確認環境：After Effects CC 26 / 27（Windows）**
 
